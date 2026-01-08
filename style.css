@@ -1,0 +1,277 @@
+@charset "UTF-8";
+
+/*{
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-image: url('Assets/Background/BackgroundProject.png');
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    background-position: top center;
+}
+
+h1 {
+    color: #ca0101;
+    text-align: center;
+    margin-top: 200px;
+    padding-right: 6px;
+    font-family: 'Arial Black', sans-serif;
+}
+
+nav ul {
+    text-align: center;
+    margin-top: 600px;
+    padding-right: 45px;
+    font-size: 32px;
+}*/
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color: rgb(37, 134, 37);
+}
+
+main {
+
+    background-size: cover;
+    width: 40vw;
+    height: 91vh;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    padding: 10px;
+    padding-top: 15px;
+    font-size: 2.5em;
+}
+
+h2 {
+    text-align: center;
+    padding: 10px;
+    font-size: 2em;
+}
+
+h3 {
+    text-align: center;
+    padding: 10px;
+    font-size: 1.6em;
+} 
+
+p, ul {
+    font-size: 1.5em;
+    text-align: justify;
+    text-indent: 20px;
+    padding: 20px;
+}
+
+li {
+    list-style-type: disc;
+    list-style-position: inside;
+}
+
+footer {
+    background-color: black;
+    padding-bottom: 1px;
+}
+
+footer > p {
+    color: white;
+    text-align: center;
+}
+
+ul > li > a {
+    font-size: 1.3em;
+    text-decoration: none;
+}
+
+ul > li > a:hover {
+    text-decoration: underline;
+}
+
+/* Infância */
+
+div.infancia {
+    background-color: rgb(24, 160, 58);
+    width: 40vw;
+    height: 100vh;
+    margin: auto;
+}
+
+img.infancia {
+    display: block;
+    width: 400px;
+    height: 400px;
+    margin: auto;
+    padding: 30px;
+}
+
+h1.infancia {
+    padding: 30px;
+}
+
+p.infancia {
+    padding: 30px;
+    text-indent: 25px;
+}
+
+a.infancia {
+    background-color: rgb(23, 97, 21);
+    display: block;
+    font-size: 2em;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 8px;
+    margin: 50px;
+}
+
+a.infancia:hover {
+    background-color: rgb(145, 8, 83);
+    color: rgb(41, 41, 41);
+}
+
+a.infancia::before {
+    content: '\1F519';
+}
+
+div.trabalha {
+    background-color: white;
+    width: 50vw;
+    height: 180vh;
+    margin: auto;
+}
+
+h1.trabalha {
+    padding: 20px;
+}
+
+p.trabalha {
+    padding: 8px;
+}
+
+div.imgtrabalha {
+    margin-left: 5px;
+}
+
+img.trabalha {
+    display: inline-block;
+    width: 400px;
+    height: 300px;
+    margin: auto;
+    padding: 30px;
+}
+
+div.fotos {
+    background-color: white;
+    width: 80vw;
+    height: 100vh;
+    margin: auto;
+}
+
+h1.fotos {
+    text-align: center;
+}
+
+div.imgfotos {
+    width: 80vw;
+}
+
+div.posicionamento {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+img.fotos {
+    width: 375px;
+    height: 375px;
+}
+
+div.casa {
+    background-color: white;
+    width: 40vw;
+    height: 100vh;
+    margin: auto;
+}
+
+p.casa {
+    text-align: justify;
+    text-indent: 20px;
+    padding: 20px;
+}
+
+img.casa {
+    display: block;
+    width: 600px;
+    height: 500px;
+    margin: auto;
+    padding: 30px;
+}
+
+div.filme {
+    background-color: rgb(240, 240, 240);
+    width: 40vw;
+    height: 100vh;
+    margin: auto;
+}
+
+img.filme {
+    display: block;
+    width: 600px;
+    height: 500px;
+    margin: auto;
+    padding: 30px;
+}
+
+a.filme {
+   background-color: rgb(23, 97, 21);
+    display: block;
+    font-size: 2em;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 8px;
+    margin: 50px;
+}
+
+a.filme:hover {
+    background-color: rgb(145, 8, 83);
+    color: rgb(41, 41, 41);
+}
+
+a.trabalha {
+    background-color: rgb(23, 97, 21);
+    display: block;
+    font-size: 2em;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 8px;
+    margin: 50px;
+}
+
+a.trabalha:hover {
+    background-color: rgb(145, 8, 83);
+    color: rgb(41, 41, 41);
+}
+
+a.fotos {
+    background-color: rgb(23, 97, 21);
+    display: block;
+    font-size: 2em;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 8px;
+    margin: 50px;
+}
+
+a.fotos:hover {
+    background-color: rgb(145, 8, 83);
+    color: rgb(41, 41, 41);
+}
